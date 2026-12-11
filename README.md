@@ -221,3 +221,6 @@ This prototype must not be relied upon as the sole safeguard for temperature-sen
 The available project demonstrates the basic concept of ESP32-based environmental monitoring with a local display and audible/visual high-temperature alarm. It is a useful proof of concept, but the current implementation is substantially narrower than the broader cold-chain solution previously described.
 
 The recommended next step is to establish ownership and licensing permission, then treat the work as an engineering development program: stabilize the core monitor, reconstruct the hardware design, add traceable storage and secure communications, and validate the complete system against clearly defined requirements.
+Complete case study:https://www.adequateinfosoft.com/case-studies/esp32-cold-chain-monitoring-device-development
+
+For more: https://www.iotappdevelopment.com/
